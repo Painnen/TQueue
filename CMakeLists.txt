@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.5)
 
-set(PROJECT_NAME TQueue)
+set(PROJECT_NAME queue)
 project(${PROJECT_NAME})
 
 # TODO(Korniakov): not sure if these lines are needed
